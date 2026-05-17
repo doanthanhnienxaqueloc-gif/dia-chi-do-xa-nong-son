@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Địa Chỉ Đỏ — Xã Nông Sơn</title>
+<meta name="description" content="Công trình thanh niên 2026 - Đoàn Hội Đội xã Nông Sơn. Giới thiệu các địa chỉ đỏ, di tích lịch sử cách mạng.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Mulish:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --red:#B22222;--red2:#8B0000;--red-glow:rgba(178,34,34,0.18);
+  --gold:#C9A84C;--gold2:#A0822A;
+  --ink:#1A1008;--ink2:#3D2B1F;
+  --stone:#F5F0E8;--stone2:#EDE5D5;--stone3:#D4C9B0;
+  --white:#FDFAF5;
+  --shadow:0 4px 32px rgba(26,16,8,0.13);
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Mulish',sans-serif;background:var(--stone);color:var(--ink);overflow-x:hidden;line-height:1.7}
+
+/* ══ LANG SWITCHER ══ */
+.lang-en{display:none}
+body.en .lang-vi{display:none}
+body.en .lang-en{display:revert}
+
+/* ══ HEADER ══ */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  background:rgba(26,16,8,0.96);backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(201,168,76,0.2);
+  height:62px;display:flex;align-items:center;
+  padding:0 32px;gap:20px;
+}
+.hdr-logo{display:flex;align-items:center;gap:11px;text-decoration:none;flex-shrink:0}
+.hdr-star{
+  width:38px;height:38px;background:var(--red);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:19px;flex-shrink:0;
+  box-shadow:0 0 0 2px var(--gold);
+}
+.hdr-title{font-family:'Playfair Display',serif;font-size:15px;color:#fff;line-height:1.15}
+.hdr-title small{display:block;font-size:10px;color:var(--gold);font-family:'Mulish',sans-serif;font-weight:500;letter-spacing:.09em;text-transform:uppercase}
+nav{display:flex;gap:2px;margin-left:auto}
+nav a{color:rgba(255,255,255,.55);text-decoration:none;font-size:12.5px;font-weight:500;padding:5px 11px;border-radius:5px;transition:.2s;letter-spacing:.02em}
+nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.lang-btn{
+  margin-left:8px;border:1.5px solid rgba(201,168,76,.5);
+  background:transparent;color:var(--gold);
+  font-family:'Mulish',sans-serif;font-size:12px;font-weight:600;
+  padding:4px 12px;border-radius:4px;cursor:pointer;
+  transition:.2s;letter-spacing:.06em;
+}
+.lang-btn:hover{background:var(--gold);color:var(--ink)}
+.menu-btn{display:none;background:none;border:none;color:#fff;font-size:22px;cursor:pointer;margin-left:auto}
+
+/* ══ HERO ══ */
+.hero{
+  margin-top:62px;min-height:100vh;
+  display:grid;grid-template-columns:1fr 1fr;
+  background:var(--ink);overflow:hidden;position:relative;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 60% 80% at 30% 50%,rgba(178,34,34,.12),transparent),
+    radial-gradient(ellipse 50% 60% at 80% 30%,rgba(201,168,76,.06),transparent);
+  pointer-events:none;z-index:0;
+}
+.hero-left{
+  display:flex;flex-direction:column;justify-content:center;
+  padding:80px 56px 80px 72px;position:relative;z-index:1;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(178,34,34,.18);border:1px solid rgba(178,34,34,.4);
+  color:#FF9999;font-size:11px;font-weight:600;letter-spacing:.13em;
+  text-transform:uppercase;padding:5px 14px;border-radius:20px;
+  margin-bottom:28px;width:fit-content;
+}
+.hero-badge::before{content:'★';color:var(--red)}
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(44px,5vw,70px);font-weight:700;
+  line-height:1.06;color:#fff;margin-bottom:22px;
+}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero-sub{color:rgba(255,255,255,.5);font-size:14.5px;font-weight:300;max-width:400px;margin-bottom:14px;line-height:1.75}
+.hero-credit{
+  color:var(--gold);font-size:12px;font-weight:600;letter-spacing:.06em;
+  text-transform:uppercase;margin-bottom:40px;opacity:.8;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-red{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--red);color:#fff;
+  padding:12px 26px;border-radius:8px;text-decoration:none;
+  font-weight:600;font-size:13.5px;border:none;cursor:pointer;
+  transition:.25s;letter-spacing:.02em;
+}
+.btn-red:hover{background:var(--red2);transform:translateY(-2px);box-shadow:0 8px 28px var(--red-glow)}
+.btn-gold{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1.5px solid var(--gold);color:var(--gold);
+  padding:12px 26px;border-radius:8px;text-decoration:none;
+  font-weight:600;font-size:13.5px;background:transparent;cursor:pointer;
+  transition:.25s;
+}
+.btn-gold:hover{background:var(--gold);color:var(--ink)}
+.hero-stats{
+  display:flex;gap:32px;margin-top:52px;
+  padding-top:32px;border-top:1px solid rgba(255,255,255,.08);
+}
+.st-num{font-family:'Playfair Display',serif;font-size:38px;color:var(--gold);line-height:1}
+.st-lbl{font-size:11.5px;color:rgba(255,255,255,.35);margin-top:5px;letter-spacing:.04em}
+
+.hero-right{position:relative;overflow:hidden}
+.hero-mosaic{
+  display:grid;grid-template-columns:1fr 1fr;
+  grid-template-rows:1fr 1fr;height:100%;gap:3px;
+}
+.mosaic-cell{
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;justify-content:center;
+}
+.mosaic-cell:first-child{grid-column:1/3}
+.mosaic-cell .cell-icon{font-size:48px;opacity:.08;color:#fff;position:absolute}
+.mosaic-cell .cell-label{
+  position:absolute;bottom:14px;left:14px;
+  background:rgba(26,16,8,.75);color:#fff;
+  font-size:11px;font-weight:600;padding:4px 10px;border-radius:4px;
+  letter-spacing:.04em;border-left:3px solid var(--red);
+}
+.mc1{background:linear-gradient(135deg,#2a0a0a,#4a1010)}
+.mc2{background:linear-gradient(135deg,#0a1a2a,#102040)}
+.mc3{background:linear-gradient(135deg,#1a2a0a,#203010)}
+.mc4{background:linear-gradient(135deg,#2a1a0a,#402010)}
+/* Animated red line */
+.hero-line{
+  position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,transparent,var(--red),var(--gold),transparent);
+  animation:lineFlow 4s ease-in-out infinite alternate;
+}
+@keyframes lineFlow{from{opacity:.4}to{opacity:1}}
+
+/* ══ SECTIONS ══ */
+.section{padding:80px 72px}
+.section.dark{background:var(--ink);color:#fff}
+.section.cream{background:var(--stone2)}
+.section.white{background:var(--white)}
+.sec-tag{
+  font-size:11px;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--red);
+  display:flex;align-items:center;gap:10px;margin-bottom:14px;
+}
+.sec-tag::before{content:'';width:28px;height:2px;background:var(--red)}
+.sec-tag.gold-tag{color:var(--gold)}
+.sec-tag.gold-tag::before{background:var(--gold)}
+.sec-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(30px,3.5vw,46px);font-weight:700;
+  line-height:1.18;color:var(--ink);margin-bottom:8px;
+}
+.sec-title em{font-style:italic;color:var(--red)}
+.section.dark .sec-title{color:#fff}
+.section.dark .sec-title em{color:var(--gold)}
+.sec-sub{font-size:14px;color:rgba(26,16,8,.45);font-weight:300;margin-bottom:46px}
+.section.dark .sec-sub{color:rgba(255,255,255,.35)}
+
+/* ══ SEARCH + FILTER ══ */
+.search-row{display:flex;gap:12px;margin-bottom:28px;max-width:520px}
+.searchbox{
+  flex:1;display:flex;align-items:center;gap:10px;
+  background:#fff;border:1.5px solid rgba(26,16,8,.1);
+  border-radius:9px;padding:0 14px;transition:.2s;
+}
+.searchbox:focus-within{border-color:var(--red)}
+.searchbox svg{color:#aaa;flex-shrink:0;width:15px;height:15px}
+.searchbox input{border:none;outline:none;font-family:'Mulish',sans-serif;font-size:14px;width:100%;background:transparent;padding:11px 0;color:var(--ink)}
+.searchbox input::placeholder{color:#bbb}
+.filter-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:38px}
+.ftab{
+  padding:6px 15px;border-radius:20px;border:1.5px solid rgba(26,16,8,.13);
+  background:transparent;font-family:'Mulish',sans-serif;font-size:12.5px;
+  color:#666;cursor:pointer;transition:.2s;font-weight:500;
+}
+.ftab:hover,.ftab.on{background:var(--red);border-color:var(--red);color:#fff}
+
+/* ══ SITE CARDS ══ */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.card{
+  background:#fff;border-radius:14px;overflow:hidden;
+  border:1px solid rgba(26,16,8,.07);transition:.3s;cursor:pointer;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 22px 52px rgba(26,16,8,.13)}
+.card-thumb{
+  height:190px;position:relative;overflow:hidden;
+  display:flex;align-items:center;justify-content:center;
+}
+.card-thumb .t-icon{font-size:52px;opacity:.1;color:#fff;position:absolute}
+.card-badge{
+  position:absolute;top:12px;left:12px;
+  background:var(--red);color:#fff;font-size:10px;font-weight:700;
+  letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:4px;z-index:2;
+}
+.card-number{
+  position:absolute;top:12px;right:12px;
+  background:rgba(0,0,0,.5);color:var(--gold);font-size:11px;font-weight:700;
+  padding:4px 9px;border-radius:4px;z-index:2;font-family:'Playfair Display',serif;
+}
+.card-body{padding:20px 22px 22px;flex:1;display:flex;flex-direction:column}
+.card-addr{display:flex;align-items:center;gap:5px;color:#aaa;font-size:11.5px;margin-bottom:9px}
+.card-name{
+  font-family:'Playfair Display',serif;font-size:19px;font-weight:700;
+  line-height:1.25;color:var(--ink);margin-bottom:10px;
+}
+.card-desc{font-size:13px;color:#666;line-height:1.65;font-weight:300;margin-bottom:16px;flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card-foot{display:flex;align-items:center;justify-content:space-between}
+.card-cat{font-size:10.5px;color:#aaa;background:var(--stone);padding:3px 9px;border-radius:4px;font-weight:600;letter-spacing:.04em}
+.card-more{font-size:12.5px;font-weight:700;color:var(--red);text-decoration:none;display:flex;align-items:center;gap:3px;transition:.2s}
+.card-more:hover{gap:7px}
+
+/* thumb gradients */
+.g1{background:linear-gradient(135deg,#3a1010 0%,#6b2020 100%)}
+.g2{background:linear-gradient(135deg,#102030 0%,#204060 100%)}
+.g3{background:linear-gradient(135deg,#1a2a10 0%,#304a20 100%)}
+.g4{background:linear-gradient(135deg,#2a1a00 0%,#503000 100%)}
+.g5{background:linear-gradient(135deg,#200a30 0%,#401060 100%)}
+.g6{background:linear-gradient(135deg,#0a2a1a 0%,#104030 100%)}
+.g7{background:linear-gradient(135deg,#2a2010 0%,#504030 100%)}
+.g8{background:linear-gradient(135deg,#1a0a20 0%,#301040 100%)}
+.g9{background:linear-gradient(135deg,#0a1020 0%,#102040 100%)}
+.g10{background:linear-gradient(135deg,#201010 0%,#401a1a 100%)}
+
+/* ══ MODAL ══ */
+.overlay{
+  position:fixed;inset:0;background:rgba(10,5,0,.8);
+  z-index:500;display:flex;align-items:center;justify-content:center;
+  padding:16px;opacity:0;pointer-events:none;transition:.3s;
+  backdrop-filter:blur(6px);
+}
+.overlay.open{opacity:1;pointer-events:all}
+.modal{
+  background:var(--white);border-radius:18px;
+  width:100%;max-width:780px;max-height:90vh;overflow-y:auto;
+  transform:translateY(24px);transition:.3s;
+}
+.overlay.open .modal{transform:translateY(0)}
+.modal::-webkit-scrollbar{width:5px}
+.modal::-webkit-scrollbar-thumb{background:var(--stone3);border-radius:3px}
+
+.modal-hero{
+  height:280px;position:relative;overflow:hidden;
+  display:flex;align-items:center;justify-content:center;border-radius:18px 18px 0 0;
+}
+.modal-hero .m-icon{font-size:72px;opacity:.08;color:#fff;position:absolute}
+.modal-hero::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 40%,rgba(10,5,0,.6));
+}
+.modal-close{
+  position:absolute;top:16px;right:16px;
+  width:36px;height:36px;background:rgba(255,255,255,.9);
+  border:none;border-radius:50%;font-size:17px;cursor:pointer;z-index:2;
+  display:flex;align-items:center;justify-content:center;transition:.2s;
+}
+.modal-close:hover{background:#fff;transform:scale(1.1)}
+.modal-body{padding:30px 36px 36px}
+.modal-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(178,34,34,.1);color:var(--red);font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;padding:4px 12px;border-radius:4px;margin-bottom:12px}
+.modal-title{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;line-height:1.22;color:var(--ink);margin-bottom:8px}
+.modal-addr{font-size:13px;color:#aaa;margin-bottom:22px;display:flex;align-items:center;gap:6px}
+
+/* Tab system */
+.tabs{display:flex;gap:0;border-bottom:2px solid var(--stone2);margin-bottom:24px}
+.tab-btn{
+  padding:10px 20px;background:none;border:none;
+  font-family:'Mulish',sans-serif;font-size:13px;font-weight:600;
+  color:#aaa;cursor:pointer;transition:.2s;position:relative;
+  border-bottom:3px solid transparent;margin-bottom:-2px;letter-spacing:.03em;
+}
+.tab-btn.on{color:var(--red);border-bottom-color:var(--red)}
+.tab-pane{display:none}
+.tab-pane.on{display:block}
+
+.modal-desc{font-size:14.5px;color:#444;line-height:1.85;font-weight:300}
+.modal-desc p{margin-bottom:14px}
+.modal-desc p:last-child{margin-bottom:0}
+
+/* Video embed */
+.video-wrap{
+  position:relative;padding-bottom:56.25%;height:0;overflow:hidden;
+  border-radius:10px;background:var(--ink);margin-bottom:16px;
+}
+.video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:none;border-radius:10px}
+.video-placeholder{
+  position:absolute;top:0;left:0;width:100%;height:100%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+  color:rgba(255,255,255,.3);
+}
+.video-placeholder .vp-icon{font-size:44px;opacity:.25}
+.video-placeholder p{font-size:12.5px;text-align:center;line-height:1.6;max-width:280px}
+.video-placeholder a{
+  background:var(--red);color:#fff;padding:8px 20px;border-radius:6px;
+  text-decoration:none;font-size:12.5px;font-weight:600;transition:.2s;
+}
+.video-placeholder a:hover{background:var(--red2)}
+.video-caption{font-size:12px;color:#aaa;text-align:center;margin-top:8px}
+
+/* Gallery in modal */
+.mgallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.mgallery-item{
+  aspect-ratio:4/3;border-radius:8px;overflow:hidden;
+  display:flex;align-items:center;justify-content:center;font-size:28px;opacity:.15;
+  cursor:pointer;transition:.2s;position:relative;
+}
+.mgallery-item:hover{opacity:.25;transform:scale(1.02)}
+.mgallery-item img{width:100%;height:100%;object-fit:cover;opacity:1}
+
+.modal-info-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.mig-item{background:var(--stone);padding:13px 15px;border-radius:9px}
+.mig-label{font-size:11px;color:#aaa;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px;font-weight:600}
+.mig-val{font-size:13.5px;color:var(--ink);font-weight:500}
+.modal-actions{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+
+/* ══ MAP SECTION ══ */
+.map-wrap{display:grid;grid-template-columns:260px 1fr;gap:20px;height:500px}
+.map-list{
+  background:rgba(255,255,255,.06);border-radius:12px;
+  border:1px solid rgba(255,255,255,.07);overflow-y:auto;padding:12px;
+}
+.map-list::-webkit-scrollbar{width:4px}
+.map-list::-webkit-scrollbar-thumb{background:rgba(255,255,255,.12);border-radius:2px}
+.mli{padding:12px 10px;border-radius:7px;cursor:pointer;transition:.2s;border-bottom:1px solid rgba(255,255,255,.04)}
+.mli:hover,.mli.on{background:rgba(178,34,34,.2);border-color:transparent}
+.mli:last-child{border-bottom:none}
+.mli-n{font-size:12.5px;font-weight:600;color:rgba(255,255,255,.8);margin-bottom:3px;line-height:1.3}
+.mli-a{font-size:10.5px;color:rgba(255,255,255,.3);line-height:1.4}
+.mli-dot{width:7px;height:7px;background:var(--red);border-radius:50%;display:inline-block;margin-right:7px;flex-shrink:0;margin-top:3px}
+
+#map-frame{border-radius:12px;overflow:hidden;background:#111;position:relative}
+.map-ph{
+  width:100%;height:100%;display:flex;align-items:center;justify-content:center;
+  flex-direction:column;gap:14px;color:rgba(255,255,255,.22);position:relative;
+}
+.map-ph::before{
+  content:'';position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:35px 35px;
+}
+.map-ph-icon{font-size:42px;position:relative;z-index:1;opacity:.3}
+.map-ph p{font-size:13px;position:relative;z-index:1;text-align:center;line-height:1.6}
+.map-ph-btn{
+  position:relative;z-index:1;background:var(--red);color:#fff;border:none;
+  padding:10px 22px;border-radius:7px;font-family:'Mulish',sans-serif;
+  font-size:13px;font-weight:600;cursor:pointer;transition:.2s;text-decoration:none;
+}
+.map-ph-btn:hover{background:var(--red2)}
+
+/* ══ TIMELINE ══ */
+.timeline{max-width:720px;margin:0 auto;position:relative}
+.timeline::before{content:'';position:absolute;left:22px;top:0;bottom:0;width:2px;background:linear-gradient(180deg,var(--red),var(--gold),transparent)}
+.tl-item{display:grid;grid-template-columns:44px 1fr;gap:24px;margin-bottom:40px;position:relative}
+.tl-item:last-child{margin-bottom:0}
+.tl-dot{display:flex;flex-direction:column;align-items:center;gap:7px;position:relative;z-index:1}
+.tl-circle{width:18px;height:18px;background:var(--red);border-radius:50%;border:3px solid var(--stone);box-shadow:0 0 0 2px var(--red);flex-shrink:0;margin-top:5px}
+.tl-year{font-size:10px;font-weight:700;color:var(--red);text-align:center;line-height:1.2;letter-spacing:.04em}
+.tl-box{background:#fff;border-radius:12px;padding:20px 24px;border:1px solid rgba(26,16,8,.07);transition:.2s}
+.tl-box:hover{box-shadow:0 6px 24px rgba(26,16,8,.09)}
+.tl-tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 9px;border-radius:3px;margin-bottom:9px}
+.tt-red{background:rgba(178,34,34,.1);color:var(--red)}
+.tt-gold{background:rgba(201,168,76,.12);color:var(--gold2)}
+.tt-blue{background:rgba(30,80,160,.08);color:#1E50A0}
+.tl-box h3{font-family:'Playfair Display',serif;font-size:19px;font-weight:700;color:var(--ink);margin-bottom:8px}
+.tl-box p{font-size:13.5px;color:#555;line-height:1.72;font-weight:300}
+
+/* ══ FOOTER ══ */
+footer{background:var(--ink2);color:rgba(255,255,255,.45);padding:52px 72px;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:48px}
+.ft-logo{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.ft-logo-icon{width:32px;height:32px;background:var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;flex-shrink:0}
+.ft-logo-text{font-family:'Playfair Display',serif;font-size:15px;color:#fff}
+.ft-desc{font-size:13px;line-height:1.75;max-width:270px}
+.ft-credit{margin-top:16px;font-size:11.5px;color:var(--gold);opacity:.7;font-weight:600;letter-spacing:.06em}
+footer h4{color:#fff;font-size:13.5px;font-weight:700;margin-bottom:16px;letter-spacing:.04em}
+footer ul{list-style:none}
+footer ul li{margin-bottom:9px}
+footer ul li a{color:rgba(255,255,255,.38);text-decoration:none;font-size:13px;transition:.2s}
+footer ul li a:hover{color:var(--gold)}
+.footer-bottom{background:var(--ink);padding:14px 72px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,.05)}
+.footer-bottom p{font-size:11.5px;color:rgba(255,255,255,.22)}
+.footer-bottom a{color:var(--red);text-decoration:none}
+
+/* ══ SCROLL FADE ══ */
+.fi{opacity:0;transform:translateY(28px);transition:opacity .65s ease,transform .65s ease}
+.fi.vis{opacity:1;transform:translateY(0)}
+
+/* ══ MOBILE NAV ══ */
+.mobile-nav{
+  position:fixed;top:62px;left:0;right:0;z-index:190;
+  background:rgba(26,16,8,.98);padding:12px 20px;
+  display:none;flex-direction:column;gap:4px;
+  border-bottom:1px solid rgba(201,168,76,.15);
+}
+.mobile-nav.open{display:flex}
+.mobile-nav a{color:rgba(255,255,255,.7);text-decoration:none;font-size:14px;font-weight:500;padding:9px 12px;border-radius:7px;transition:.2s}
+.mobile-nav a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.mobile-nav .lang-btn{width:fit-content;margin-top:8px}
+
+/* ══ RESPONSIVE ══ */
+@media(max-width:900px){
+  header{padding:0 18px}
+  nav{display:none}
+  .menu-btn{display:block}
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-left{padding:56px 22px 40px}
+  .hero-right{height:260px}
+  .section{padding:56px 22px}
+  .map-wrap{grid-template-columns:1fr;height:auto}
+  .map-list{height:160px}
+  #map-frame{height:300px}
+  footer{grid-template-columns:1fr;padding:40px 22px;gap:28px}
+  .footer-bottom{padding:14px 22px;flex-direction:column;gap:6px;text-align:center}
+  .cards{grid-template-columns:1fr}
+  .mgallery{grid-template-columns:repeat(2,1fr)}
+  .modal-body{padding:22px 20px 24px}
+  .modal-info-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <a href="#" class="hdr-logo">
+    <div class="hdr-star">★</div>
+    <div class="hdr-title">
+      <span class="lang-vi">Địa Chỉ Đỏ Nông Sơn</span>
+      <span class="lang-en">Red Sites — Nong Son</span>
+      <small class="lang-vi">Đoàn – Hội – Đội xã Nông Sơn · 2026</small>
+      <small class="lang-en">Youth Union · Nong Son Commune · 2026</small>
+    </div>
+  </a>
+  <nav>
+    <a href="#di-tich" class="lang-vi">Di tích</a>
+    <a href="#di-tich" class="lang-en">Sites</a>
+    <a href="#ban-do" class="lang-vi">Bản đồ</a>
+    <a href="#ban-do" class="lang-en">Map</a>
+    <a href="#lich-su" class="lang-vi">Lịch sử</a>
+    <a href="#lich-su" class="lang-en">History</a>
+    <a href="#gioi-thieu" class="lang-vi">Giới thiệu</a>
+    <a href="#gioi-thieu" class="lang-en">About</a>
+  </nav>
+  <button class="lang-btn" onclick="toggleLang()" id="langBtn">EN</button>
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#di-tich" onclick="toggleMenu()"><span class="lang-vi">Di tích lịch sử</span><span class="lang-en">Historical Sites</span></a>
+  <a href="#ban-do" onclick="toggleMenu()"><span class="lang-vi">Bản đồ</span><span class="lang-en">Map</span></a>
+  <a href="#lich-su" onclick="toggleMenu()"><span class="lang-vi">Lịch sử</span><span class="lang-en">History</span></a>
+  <a href="#gioi-thieu" onclick="toggleMenu()"><span class="lang-vi">Giới thiệu</span><span class="lang-en">About</span></a>
+  <button class="lang-btn" onclick="toggleLang()">EN / VI</button>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-badge">
+      <span class="lang-vi">★ Công trình thanh niên 2026</span>
+      <span class="lang-en">★ Youth Project 2026</span>
+    </div>
+    <h1 class="lang-vi">Những <em>Địa Chỉ Đỏ</em><br>Của Quê Hương<br>Nông Sơn</h1>
+    <h1 class="lang-en">The <em>Red Sites</em><br>of Nong Son<br>Commune</h1>
+    <p class="hero-sub lang-vi">Ghi dấu và tôn vinh những địa điểm lịch sử, di tích cách mạng, nơi gắn liền với cuộc đấu tranh anh hùng của quân và dân xã Nông Sơn, tỉnh Quảng Nam qua các thời kỳ.</p>
+    <p class="hero-sub lang-en">Preserving and honoring the historical sites and revolutionary relics connected to the heroic struggle of the people of Nong Son Commune, Quang Nam Province.</p>
+    <p class="hero-credit lang-vi">Đoàn Thanh niên – Hội Liên hiệp Thanh niên – Đội Thiếu niên xã Nông Sơn</p>
+    <p class="hero-credit lang-en">Youth Union – Youth Federation – Pioneers Association of Nong Son</p>
+    <div class="hero-actions">
+      <a href="#di-tich" class="btn-red">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span class="lang-vi">Khám phá di tích</span>
+        <span class="lang-en">Explore Sites</span>
+      </a>
+      <a href="#lich-su" class="btn-gold">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span class="lang-vi">Dòng thời gian</span>
+        <span class="lang-en">Timeline</span>
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="st-num">10</div><div class="st-lbl lang-vi">Địa chỉ đỏ</div><div class="st-lbl lang-en">Red Sites</div></div>
+      <div><div class="st-num">80+</div><div class="st-lbl lang-vi">Năm lịch sử</div><div class="st-lbl lang-en">Years of History</div></div>
+      <div><div class="st-num">QNam</div><div class="st-lbl lang-vi">Quảng Nam</div><div class="st-lbl lang-en">Quang Nam</div></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-line"></div>
+    <div class="hero-mosaic">
+      <div class="mosaic-cell mc1"><span class="cell-icon">⚔️</span><div class="cell-label lang-vi">Nghĩa trang Liệt sĩ</div><div class="cell-label lang-en">Martyrs' Cemetery</div></div>
+      <div class="mosaic-cell mc2"><span class="cell-icon">🏛️</span><div class="cell-label lang-vi">Bia chiến thắng</div><div class="cell-label lang-en">Victory Stele</div></div>
+      <div class="mosaic-cell mc3"><span class="cell-icon">🌿</span><div class="cell-label lang-vi">Khu căn cứ CM</div><div class="cell-label lang-en">Revolutionary Base</div></div>
+      <div class="mosaic-cell mc4"><span class="cell-icon">📜</span><div class="cell-label lang-vi">Chi bộ Đảng đầu tiên</div><div class="cell-label lang-en">First Party Cell</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DI TÍCH -->
+<section class="section white" id="di-tich">
+  <div class="sec-tag fi"><span class="lang-vi">10 địa điểm lịch sử</span><span class="lang-en">10 Historical Sites</span></div>
+  <h2 class="sec-title fi"><span class="lang-vi">Địa Chỉ <em>Đỏ</em> Nông Sơn</span><span class="lang-en">Red Sites of <em>Nong Son</em></span></h2>
+  <p class="sec-sub fi"><span class="lang-vi">Nhấn vào từng di tích để xem hình ảnh, video và thuyết minh chi tiết</span><span class="lang-en">Click each site to view images, video and detailed description</span></p>
+
+  <div class="search-row fi">
+    <div class="searchbox">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="searchInput" placeholder="Tìm kiếm di tích... / Search sites...">
+    </div>
+  </div>
+  <div class="filter-row fi">
+    <button class="ftab on" data-f="all"><span class="lang-vi">Tất cả</span><span class="lang-en">All</span></button>
+    <button class="ftab" data-f="nghi-trang"><span class="lang-vi">Nghĩa trang</span><span class="lang-en">Cemetery</span></button>
+    <button class="ftab" data-f="bia"><span class="lang-vi">Bia / Nhà bia</span><span class="lang-en">Stele</span></button>
+    <button class="ftab" data-f="can-cu"><span class="lang-vi">Căn cứ / Khu di tích</span><span class="lang-en">Base / Relic</span></button>
+    <button class="ftab" data-f="khac"><span class="lang-vi">Di tích khác</span><span class="lang-en">Other</span></button>
+  </div>
+
+  <div class="cards" id="cardsGrid">
+    <!-- Cards rendered by JS -->
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="section dark" id="ban-do">
+  <div class="sec-tag gold-tag fi"><span class="lang-vi">Vị trí trên bản đồ</span><span class="lang-en">Map Location</span></div>
+  <h2 class="sec-title fi"><span class="lang-vi">Bản Đồ <em>Di Tích</em></span><span class="lang-en">Sites <em>Map</em></span></h2>
+  <p class="sec-sub fi"><span class="lang-vi">Các địa chỉ đỏ phân bố trên địa bàn xã Nông Sơn, huyện Nông Sơn, tỉnh Quảng Nam</span><span class="lang-en">Red sites distributed across Nong Son Commune, Nong Son District, Quang Nam Province</span></p>
+  <div class="map-wrap fi">
+    <div class="map-list" id="mapList"></div>
+    <div id="map-frame">
+      <div class="map-ph">
+        <div class="map-ph-icon">🗺️</div>
+        <p class="lang-vi">Bản đồ xã Nông Sơn<br>huyện Nông Sơn, Quảng Nam<br><br><em style="font-size:11px;opacity:.6">→ Nhúng Google Maps vào đây</em></p>
+        <p class="lang-en">Map of Nong Son Commune<br>Nong Son District, Quang Nam<br><br><em style="font-size:11px;opacity:.6">→ Embed Google Maps here</em></p>
+        <a class="map-ph-btn" href="https://maps.google.com/?q=Nong+Son+Quang+Nam+Vietnam" target="_blank">
+          <span class="lang-vi">Mở Google Maps ↗</span>
+          <span class="lang-en">Open Google Maps ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LỊCH SỬ -->
+<section class="section cream" id="lich-su">
+  <div class="sec-tag fi"><span class="lang-vi">Dòng thời gian lịch sử</span><span class="lang-en">Historical Timeline</span></div>
+  <h2 class="sec-title fi"><span class="lang-vi">Trang Sử <em>Vàng Son</em></span><span class="lang-en">Pages of <em>Heroic History</em></span></h2>
+  <p class="sec-sub fi"><span class="lang-vi">Những mốc lịch sử quan trọng gắn với vùng đất Nông Sơn anh hùng</span><span class="lang-en">Key historical milestones linked to the heroic land of Nong Son</span></p>
+  <div class="timeline fi">
+
+    <div class="tl-item">
+      <div class="tl-dot"><div class="tl-circle"></div><div class="tl-year">1930</div></div>
+      <div class="tl-box">
+        <div class="tl-tag tt-red lang-vi">Thành lập Đảng</div>
+        <div class="tl-tag tt-red lang-en">Party Founded</div>
+        <h3 class="lang-vi">Thành lập Chi bộ Nguyễn Duy Hiệu</h3>
+        <h3 class="lang-en">Establishment of Nguyen Duy Hieu Party Cell</h3>
+        <p class="lang-vi">Chi bộ Đảng mang tên Nguyễn Duy Hiệu được thành lập, trở thành chi bộ tiền thân của Đảng bộ xã Quế Lộc (cũ) — ngọn lửa đầu tiên thắp sáng phong trào cách mạng trên mảnh đất Nông Sơn.</p>
+        <p class="lang-en">The Nguyen Duy Hieu Party Cell was established, becoming the precursor of the Que Loc Commune Party Committee — the first flame igniting the revolutionary movement in Nong Son.</p>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"><div class="tl-circle"></div><div class="tl-year">1945</div></div>
+      <div class="tl-box">
+        <div class="tl-tag tt-gold lang-vi">Cách mạng Tháng Tám</div>
+        <div class="tl-tag tt-gold lang-en">August Revolution</div>
+        <h3 class="lang-vi">Nhân dân Nông Sơn đứng lên khởi nghĩa</h3>
+        <h3 class="lang-en">People of Nong Son Rise Up</h3>
+        <p class="lang-vi">Cùng với toàn quốc, nhân dân Nông Sơn tham gia Cách mạng Tháng Tám, giành chính quyền về tay nhân dân, mở ra trang sử mới cho vùng đất giàu truyền thống yêu nước này.</p>
+        <p class="lang-en">Together with the whole country, the people of Nong Son joined the August Revolution, seizing power for the people and opening a new chapter for this land with a rich patriotic tradition.</p>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"><div class="tl-circle"></div><div class="tl-year">1954–<br>1975</div></div>
+      <div class="tl-box">
+        <div class="tl-tag tt-red lang-vi">Kháng chiến chống Mỹ</div>
+        <div class="tl-tag tt-red lang-en">Anti-American Resistance</div>
+        <h3 class="lang-vi">Nông Sơn – Trung Phước: Chiến địa anh hùng</h3>
+        <h3 class="lang-en">Nong Son – Trung Phuoc: Heroic Battleground</h3>
+        <p class="lang-vi">Vùng đất Nông Sơn – Trung Phước trở thành chiến địa ác liệt trong cuộc kháng chiến chống Mỹ cứu nước. Quân và dân địa phương chiến đấu kiên cường, lập nhiều chiến công vang dội, được ghi danh trên bia chiến thắng hào hùng.</p>
+        <p class="lang-en">The Nong Son – Trung Phuoc area became a fierce battleground during the resistance war against the Americans. Local forces and people fought valiantly, achieving great victories commemorated on the Victory Stele.</p>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"><div class="tl-circle"></div><div class="tl-year">1975</div></div>
+      <div class="tl-box">
+        <div class="tl-tag tt-blue lang-vi">Giải phóng</div>
+        <div class="tl-tag tt-blue lang-en">Liberation</div>
+        <h3 class="lang-vi">Ngày giải phóng quê hương</h3>
+        <h3 class="lang-en">Day of Liberation</h3>
+        <p class="lang-vi">Chiến dịch Hồ Chí Minh lịch sử toàn thắng. Nông Sơn hoàn toàn giải phóng, nhân dân vui mừng đón chào ngày thống nhất đất nước sau bao năm chiến đấu gian khổ và hy sinh.</p>
+        <p class="lang-en">The historic Ho Chi Minh Campaign achieved total victory. Nong Son was fully liberated, and the people joyfully welcomed the day of national reunification after years of arduous struggle and sacrifice.</p>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"><div class="tl-circle"></div><div class="tl-year">Nay<br>Now</div></div>
+      <div class="tl-box">
+        <div class="tl-tag tt-blue lang-vi">Xây dựng & Phát triển</div>
+        <div class="tl-tag tt-blue lang-en">Building & Development</div>
+        <h3 class="lang-vi">Thế hệ trẻ gìn giữ truyền thống</h3>
+        <h3 class="lang-en">Youth Preserving Tradition</h3>
+        <p class="lang-vi">Đoàn – Hội – Đội xã Nông Sơn thực hiện công trình thanh niên 2026: số hóa và giới thiệu các địa chỉ đỏ, giúp thế hệ trẻ hiểu hơn về lịch sử hào hùng của quê hương, tiếp nối và phát huy truyền thống cách mạng.</p>
+        <p class="lang-en">The Youth Union of Nong Son Commune carries out the 2026 Youth Project: digitizing and introducing red sites, helping younger generations understand the heroic history of their homeland and carry on the revolutionary tradition.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GIỚI THIỆU -->
+<section class="section white" id="gioi-thieu">
+  <div class="sec-tag fi"><span class="lang-vi">Về dự án</span><span class="lang-en">About the Project</span></div>
+  <h2 class="sec-title fi"><span class="lang-vi">Công Trình <em>Thanh Niên</em> 2026</span><span class="lang-en"><em>Youth Project</em> 2026</span></h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:16px" class="fi">
+    <div>
+      <p style="font-size:14.5px;line-height:1.85;color:#444;font-weight:300;margin-bottom:18px" class="lang-vi">
+        Đây là công trình thanh niên tiêu biểu năm 2026 của <strong style="color:var(--ink);font-weight:600">Đoàn Thanh niên Cộng sản Hồ Chí Minh – Hội Liên hiệp Thanh niên Việt Nam – Đội Thiếu niên Tiền phong Hồ Chí Minh xã Nông Sơn</strong>.
+      </p>
+      <p style="font-size:14.5px;line-height:1.85;color:#444;font-weight:300;margin-bottom:18px" class="lang-vi">
+        Mục tiêu của dự án là số hóa, bảo tồn và lan tỏa giá trị lịch sử của 10 địa chỉ đỏ trên địa bàn xã, giúp thế hệ trẻ dễ dàng tiếp cận và hiểu sâu hơn về truyền thống cách mạng của quê hương.
+      </p>
+      <p style="font-size:14.5px;line-height:1.85;color:#444;font-weight:300" class="lang-en">
+        This is the exemplary 2026 Youth Project of the <strong style="color:var(--ink);font-weight:600">Ho Chi Minh Communist Youth Union – Vietnam Youth Federation – Ho Chi Minh Pioneer Organization of Nong Son Commune</strong>. The project aims to digitize, preserve, and spread the historical value of 10 red sites across the commune.
+      </p>
+    </div>
+    <div style="background:var(--stone);border-radius:14px;padding:28px 30px">
+      <div style="font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--red);margin-bottom:18px" class="lang-vi">Thông tin liên hệ</div>
+      <div style="font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--red);margin-bottom:18px" class="lang-en">Contact Information</div>
+      <p style="font-size:13.5px;color:#555;line-height:2">
+        📍 <span class="lang-vi">Xã Nông Sơn, huyện Nông Sơn, tỉnh Quảng Nam</span><span class="lang-en">Nong Son Commune, Nong Son District, Quang Nam Province</span><br>
+        🏛️ <span class="lang-vi">UBND xã Nông Sơn</span><span class="lang-en">Nong Son Commune People's Committee</span><br>
+        📱 <span class="lang-vi">Đoàn xã Nông Sơn</span><span class="lang-en">Nong Son Youth Union</span><br>
+        🌐 <span class="lang-vi">Công trình thanh niên 2026</span><span class="lang-en">Youth Project 2026</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="ft-logo">
+      <div class="ft-logo-icon">★</div>
+      <div class="ft-logo-text lang-vi">Địa Chỉ Đỏ Nông Sơn</div>
+      <div class="ft-logo-text lang-en">Nong Son Red Sites</div>
+    </div>
+    <p class="ft-desc lang-vi">Cổng thông tin giới thiệu các địa chỉ đỏ, di tích lịch sử cách mạng xã Nông Sơn, huyện Nông Sơn, tỉnh Quảng Nam.</p>
+    <p class="ft-desc lang-en">Information portal introducing the red sites and revolutionary historical relics of Nong Son Commune, Quang Nam Province.</p>
+    <p class="ft-credit lang-vi">★ Công trình thanh niên 2026 – Đoàn – Hội – Đội xã Nông Sơn</p>
+    <p class="ft-credit lang-en">★ Youth Project 2026 – Nong Son Youth Union</p>
+  </div>
+  <div>
+    <h4 class="lang-vi">Địa chỉ đỏ</h4>
+    <h4 class="lang-en">Red Sites</h4>
+    <ul id="footerLinks"></ul>
+  </div>
+  <div>
+    <h4 class="lang-vi">Liên kết</h4>
+    <h4 class="lang-en">Links</h4>
+    <ul>
+      <li><a href="#"><span class="lang-vi">UBND xã Nông Sơn</span><span class="lang-en">Nong Son Commune People's Committee</span></a></li>
+      <li><a href="#"><span class="lang-vi">Huyện uỷ Nông Sơn</span><span class="lang-en">Nong Son District Party Committee</span></a></li>
+      <li><a href="#"><span class="lang-vi">Tỉnh Đoàn Quảng Nam</span><span class="lang-en">Quang Nam Provincial Youth Union</span></a></li>
+      <li><a href="#"><span class="lang-vi">Di sản Quảng Nam</span><span class="lang-en">Quang Nam Heritage</span></a></li>
+    </ul>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <p class="lang-vi">© 2026 Đoàn – Hội – Đội xã Nông Sơn. Bảo lưu mọi quyền.</p>
+  <p class="lang-en">© 2026 Nong Son Youth Union. All rights reserved.</p>
+  <p class="lang-vi"><a href="#di-tich">Khám phá di tích</a> · Xã Nông Sơn, Quảng Nam</p>
+  <p class="lang-en"><a href="#di-tich">Explore Sites</a> · Nong Son, Quang Nam</p>
+</div>
+
+<!-- MODAL -->
+<div class="overlay" id="overlay" onclick="closeOutside(event)">
+  <div class="modal" id="modal">
+    <div class="modal-hero" id="mHero">
+      <div class="m-icon" id="mIcon">🏛️</div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-badge" id="mBadge">Di tích</div>
+      <div class="modal-title" id="mTitle">Tên di tích</div>
+      <div class="modal-addr"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span id="mAddr">Địa chỉ</span></div>
+
+      <div class="tabs">
+        <button class="tab-btn on lang-vi" onclick="switchTab('thuyet-minh',this)">📖 Thuyết minh</button>
+        <button class="tab-btn on lang-en" onclick="switchTab('thuyet-minh',this)">📖 Description</button>
+        <button class="tab-btn lang-vi" onclick="switchTab('video',this)">🎬 Video</button>
+        <button class="tab-btn lang-en" onclick="switchTab('video',this)">🎬 Video</button>
+        <button class="tab-btn lang-vi" onclick="switchTab('hinh-anh',this)">📸 Hình ảnh</button>
+        <button class="tab-btn lang-en" onclick="switchTab('hinh-anh',this)">📸 Photos</button>
+        <button class="tab-btn lang-vi" onclick="switchTab('thong-tin',this)">ℹ️ Thông tin</button>
+        <button class="tab-btn lang-en" onclick="switchTab('thong-tin',this)">ℹ️ Info</button>
+      </div>
+
+      <div class="tab-pane on" id="tab-thuyet-minh">
+        <div class="modal-desc" id="mDesc"></div>
+      </div>
+      <div class="tab-pane" id="tab-video">
+        <div class="video-wrap" id="mVideoWrap"></div>
+        <div class="video-caption lang-vi" id="mVideoCaption"></div>
+      </div>
+      <div class="tab-pane" id="tab-hinh-anh">
+        <div class="mgallery" id="mGallery"></div>
+        <p style="font-size:12px;color:#aaa;margin-top:12px;text-align:center" class="lang-vi">💡 Thay thế bằng ảnh thật khi có tư liệu ảnh</p>
+        <p style="font-size:12px;color:#aaa;margin-top:12px;text-align:center" class="lang-en">💡 Replace with real photos when available</p>
+      </div>
+      <div class="tab-pane" id="tab-thong-tin">
+        <div class="modal-info-grid" id="mInfo"></div>
+      </div>
+
+      <div class="modal-actions">
+        <a href="#ban-do" class="btn-red" onclick="closeModal()">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span class="lang-vi">Xem trên bản đồ</span><span class="lang-en">View on Map</span>
+        </a>
+        <button class="btn-gold" onclick="closeModal()"><span class="lang-vi">Đóng lại</span><span class="lang-en">Close</span></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ══ DATA ══════════════════════════════════════════════════════ */
+const SITES = [
+  {
+    id:1, cat:'nghi-trang', icon:'🪦', thumb:'g1',
+    nameVi:'Nghĩa trang Liệt sĩ xã Nông Sơn',
+    nameEn:'Nong Son Commune Martyrs\' Cemetery',
+    addrVi:'Xã Nông Sơn, huyện Nông Sơn, tỉnh Quảng Nam',
+    addrEn:'Nong Son Commune, Nong Son District, Quang Nam Province',
+    catLabelVi:'Nghĩa trang Liệt sĩ', catLabelEn:'Martyrs\' Cemetery',
+    descVi:`<p>Nghĩa trang Liệt sĩ xã Nông Sơn là nơi an nghỉ của những người con ưu tú đã anh dũng hy sinh trong hai cuộc kháng chiến chống thực dân Pháp và đế quốc Mỹ, bảo vệ Tổ quốc và nhân dân.</p><p>Đây là địa điểm giáo dục truyền thống cách mạng cho các thế hệ, đặc biệt là thế hệ trẻ xã Nông Sơn. Hàng năm vào các ngày lễ lớn, đông đảo cán bộ, nhân dân và học sinh đến dâng hương, tưởng niệm các anh hùng liệt sĩ.</p><p>Công trình được quy hoạch, tôn tạo khang trang, trở thành biểu tượng thiêng liêng của lòng biết ơn thế hệ sau đối với những người đã ngã xuống vì độc lập tự do của Tổ quốc.</p>`,
+    descEn:`<p>The Nong Son Commune Martyrs' Cemetery is the resting place of outstanding sons and daughters who heroically sacrificed their lives in the two resistance wars against French colonialism and American imperialism to protect the nation and its people.</p><p>This is a site for revolutionary tradition education for all generations, especially the youth of Nong Son Commune. Each year on major holidays, officials, citizens and students come to offer incense and pay tribute to the heroic martyrs.</p>`,
+    videoId:'',
+    videoDescVi:'Video giới thiệu Nghĩa trang Liệt sĩ xã Nông Sơn',
+    videoDescEn:'Introduction video of Nong Son Martyrs\' Cemetery',
+    infoVi:{period:'Kháng chiến chống Pháp & Mỹ',type:'Nghĩa trang liệt sĩ',status:'Được bảo tồn & tôn tạo',recognized:'Cấp huyện'},
+    infoEn:{period:'Anti-French & Anti-American War',type:'Martyrs\' Cemetery',status:'Preserved & restored',recognized:'District level'},
+  },
+  {
+    id:2, cat:'nghi-trang', icon:'🪦', thumb:'g2',
+    nameVi:'Nghĩa trang Liệt sĩ Quế Lộc',
+    nameEn:'Que Loc Martyrs\' Cemetery',
+    addrVi:'Xã Quế Lộc (cũ) – nay thuộc xã Nông Sơn, Quảng Nam',
+    addrEn:'Former Que Loc Commune – now part of Nong Son Commune, Quang Nam',
+    catLabelVi:'Nghĩa trang Liệt sĩ', catLabelEn:'Martyrs\' Cemetery',
+    descVi:`<p>Nghĩa trang Liệt sĩ Quế Lộc là nơi quy tập hài cốt và tưởng niệm các chiến sĩ, cán bộ cách mạng đã hy sinh trên địa bàn xã Quế Lộc trong hai cuộc kháng chiến vĩ đại của dân tộc.</p><p>Được xây dựng và tôn tạo qua nhiều giai đoạn, nghĩa trang hôm nay là nơi linh thiêng, ghi dấu công ơn của biết bao thế hệ cha ông đã đổ xương máu để bảo vệ từng tấc đất quê hương.</p><p>Đây là địa chỉ đỏ quan trọng trong hành trình giáo dục lịch sử, đạo đức cách mạng cho thanh thiếu niên xã Nông Sơn hôm nay và mai sau.</p>`,
+    descEn:`<p>Que Loc Martyrs' Cemetery is the site where remains of revolutionary fighters and cadres who sacrificed their lives in Que Loc Commune during the nation's two great resistance wars are gathered and commemorated.</p><p>Built and restored over many periods, the cemetery today is a sacred place honoring the sacrifices of generations of ancestors who shed their blood to protect every inch of their homeland.</p>`,
+    videoId:'',
+    videoDescVi:'Video giới thiệu Nghĩa trang Liệt sĩ Quế Lộc',
+    videoDescEn:'Introduction video of Que Loc Martyrs\' Cemetery',
+    infoVi:{period:'Kháng chiến 1945–1975',type:'Nghĩa trang liệt sĩ',status:'Được bảo tồn',recognized:'Cấp huyện'},
+    infoEn:{period:'Resistance War 1945–1975',type:'Martyrs\' Cemetery',status:'Preserved',recognized:'District level'},
+  },
+  {
+    id:3, cat:'bia', icon:'🏛️', thumb:'g3',
+    nameVi:'Nhà bia ghi danh Liệt sĩ Quế Lộc',
+    nameEn:'Que Loc Martyrs\' Memorial Stele House',
+    addrVi:'Xã Quế Lộc (cũ) – nay thuộc xã Nông Sơn, Quảng Nam',
+    addrEn:'Former Que Loc – now Nong Son Commune, Quang Nam',
+    catLabelVi:'Nhà bia ghi danh', catLabelEn:'Memorial Stele',
+    descVi:`<p>Nhà bia ghi danh Liệt sĩ Quế Lộc được xây dựng để khắc ghi tên tuổi những người con ưu tú của quê hương Quế Lộc đã ngã xuống vì độc lập, tự do của Tổ quốc.</p><p>Từng cái tên được khắc trên bia đá là một cuộc đời, một lý tưởng cao đẹp, một hy sinh lặng thầm nhưng vô cùng cao cả. Nhà bia là nơi để hậu thế ghi nhớ, biết ơn và học tập từ tấm gương của các anh hùng liệt sĩ.</p><p>Hàng năm vào dịp 27/7 và các ngày lễ lớn, nhân dân và học sinh đến thắp hương, ôn lại lịch sử hào hùng của mảnh đất này.</p>`,
+    descEn:`<p>The Que Loc Martyrs' Memorial Stele House was built to enshrine the names of Que Loc's outstanding sons and daughters who fell for the independence and freedom of the Fatherland.</p><p>Each name engraved on the stone stele represents a life, a noble ideal, and a quiet but supremely noble sacrifice. The stele house is where future generations remember, express gratitude, and learn from the example of heroic martyrs.</p>`,
+    videoId:'',
+    videoDescVi:'Video giới thiệu Nhà bia ghi danh Liệt sĩ Quế Lộc',
+    videoDescEn:'Introduction to Que Loc Martyrs\' Memorial Stele House',
+    infoVi:{period:'Sau 1975',type:'Nhà bia tưởng niệm',status:'Đang bảo tồn',recognized:'Cấp xã'},
+    infoEn:{period:'Post-1975',type:'Memorial Stele House',status:'Preserved',recognized:'Commune level'},
+  },
+  {
+    id:4, cat:'bia', icon:'⚔️', thumb:'g4',
+    nameVi:'Bia chiến thắng Nông Sơn – Trung Phước',
+    nameEn:'Nong Son – Trung Phuoc Victory Stele',
+    addrVi:'Xã Nông Sơn, huyện Nông Sơn, tỉnh Quảng Nam',
+    addrEn:'Nong Son Commune, Nong Son District, Quang Nam',
+    catLabelVi:'Bia chiến thắng', catLabelEn:'Victory Stele',
+    descVi:`<p>Bia chiến thắng Nông Sơn – Trung Phước được dựng lên để ghi nhớ chiến công vang dội của quân và dân địa phương trong các trận đánh ác liệt trên chiến trường Nông Sơn – Trung Phước.</p><p>Đây là một trong những địa danh lịch sử quan trọng bậc nhất của vùng đất Nông Sơn, minh chứng cho tinh thần chiến đấu kiên cường, bất khuất của nhân dân địa phương trong cuộc kháng chiến chống Mỹ cứu nước.</p><p>Bia chiến thắng hôm nay là biểu tượng tự hào của cả vùng đất, là nguồn cảm hứng cho thế hệ trẻ tiếp tục phấn đấu xây dựng quê hương.</p>`,
+    descEn:`<p>The Nong Son – Trung Phuoc Victory Stele was erected to commemorate the resounding victories of local forces and people in the fierce battles fought on the Nong Son – Trung Phuoc battlefield.</p><p>This is one of the most important historical sites in the Nong Son region, testifying to the indomitable fighting spirit of the local people during the resistance war against the Americans.</p>`,
+    videoId:'',
+    videoDescVi:'Video giới thiệu Bia chiến thắng Nông Sơn – Trung Phước',
+    videoDescEn:'Introduction to Nong Son – Trung Phuoc Victory Stele',
+    infoVi:{period:'Kháng chiến chống Mỹ',type:'Bia chiến thắng',status:'Được bảo tồn',recognized:'Cấp tỉnh'},
+    infoEn:{period:'Anti-American Resistance',type:'Victory Stele',status:'Preserved',recognized:'Provincial level'},
+  },
+  {
+    id:5, cat:'bia', icon:'🪖', thumb:'g5',
+    nameVi:'Bia ghi danh Liệt sĩ Trung đoàn 31, Sư đoàn 2, Quân khu 5',
+    nameEn:'Martyrs\' Stele – Regiment 31, Division 2, Military Region 5',
+    addrVi:'Xã Nông Sơn, huyện Nông Sơn, tỉnh Quảng Nam',
+    addrEn:'Nong Son Commune, Nong Son District, Quang Nam',
+    catLabelVi:'Bia ghi danh liệt sĩ', catLabelEn:'Martyrs\' Memorial Stele',
+    descVi:`<p>Bia ghi danh Liệt sĩ Trung đoàn 31, Sư đoàn 2, Quân khu 5 ghi nhớ công ơn các chiến sĩ của đơn vị quân đội hào hùng này đã hy sinh trên mảnh đất Nông Sơn trong cuộc kháng chiến chống Mỹ cứu nước.</p><p>Trung đoàn 31, Sư đoàn 2, Quân khu 5 là một trong những đơn vị chiến đấu anh dũng nhất trên chiến trường Khu 5, gắn bó mật thiết với mảnh đất và con người Quảng Nam trong những năm tháng gian khổ nhất của cuộc chiến.</p><p>Bia ghi danh là lời tri ân sâu sắc của nhân dân địa phương đối với những người lính đã ngã xuống ngay trên mảnh đất này.</p>`,
+    descEn:`<p>The Martyrs' Stele of Regiment 31, Division 2, Military Region 5 commemorates the soldiers of this heroic military unit who sacrificed their lives in Nong Son during the resistance war against the Americans.</p><p>Regiment 31, Division 2, Military Region 5 was among the most valiant fighting units on the Zone 5 battlefield, closely linked with the land and people of Quang Nam during the most difficult years of the war.</p>`,
+    videoId:'',
+    videoDescVi:'Video giới thiệu Bia ghi danh Liệt sĩ Trung đoàn 31',
+    videoDescEn:'Introduction to Regiment 31 Martyrs\' Memorial Stele',
+    infoVi:{period:'Kháng chiến chống Mỹ',type:'Bia tưởng niệm quân đội',status:'Được bảo tồn',recognized:'Cấp tỉnh'},
+    infoEn:{period:'Anti-American Resistance',type:'Military Memorial Stele',status:'Preserved',recognized:'Provincial level'},
+  },
+  {
+    id:6, cat:'khac', icon:'🏯', thumb:'g6',
+    nameVi:'Dinh Bà Thu Bồn',
+    nameEn:'Thu Bon Lady Shrine',
+    addrVi:'Ven sông Thu Bồn, xã Nông Sơn, huyện Nông Sơn',
+    addrEn:'Along Thu Bon River, Nong Son Commune',
+    catLabelVi:'Di tích tín ngưỡng – Lịch sử', catLabelEn:'Cultural & Historical Relic',
+    descVi:`<p>Dinh Bà Thu Bồn là một di tích tín ngưỡng dân gian đặc sắc, gắn liền với tín ngưỡng thờ Bà Thu Bồn – vị thần bảo hộ của dòng sông và vùng đất ven sông Thu Bồn từ hàng trăm năm nay.</p><p>Nơi đây không chỉ là địa điểm sinh hoạt tín ngưỡng tâm linh của người dân địa phương mà còn là chứng nhân lịch sử, đã từng là nơi cất giấu tài liệu, nuôi giấu cán bộ cách mạng trong thời kỳ kháng chiến.</p><p>Hàng năm lễ hội Bà Thu Bồn thu hút đông đảo người dân và du khách, là nét đẹp văn hóa tâm linh độc đáo của vùng đất xứ Quảng.</p>`,
+    descEn:`<p>The Thu Bon Lady Shrine is a unique folk religious relic, associated with the worship of Lady Thu Bon – the guardian deity of the Thu Bon River and its surrounding lands for hundreds of years.</p><p>This site is not only a place of local spiritual practice but also a historical witness, having once served as a hiding place for documents and revolutionary cadres during the resistance war.</p><p>The annual Thu Bon Lady Festival attracts many locals and visitors, representing a unique cultural and spiritual tradition of Quang Nam.</p>`,
+    videoId:'',
+    videoDescVi:'Video giới thiệu Dinh Bà Thu Bồn và lễ hội truyền thống',
+    videoDescEn:'Introduction to Thu Bon Lady Shrine and traditional festival',
+    infoVi:{period:'Hàng trăm năm tuổi',type:'Di tích tín ngưỡng dân gian',status:'Đang bảo tồn',recognized:'Cấp tỉnh'},
+    infoEn:{period:'Hundreds of years old',type:'Folk Religious Relic',status:'Active & preserved',recognized:'Provincial level'},
+  },
+  {
+    id:7, cat:'can-cu', icon:'🌿', thumb:'g7',
+    nameVi:'Khu di tích căn cứ Tân Tỉnh',
+    nameEn:'Tan Tinh Revolutionary Base Relic Site',
+    addrVi:'Vùng núi Tân Tỉnh, xã Nông Sơn, Quảng Nam',
+    addrEn:'Tan Tinh mountain area, Nong Son Commune, Quang Nam',
+    catLabelVi:'Căn cứ cách mạng', catLabelEn:'Revolutionary Base',
+    descVi:`<p>Khu di tích căn cứ Tân Tỉnh là nơi từng là căn cứ địa cách mạng quan trọng của lực lượng kháng chiến trong thời kỳ chống Mỹ cứu nước. Dựa vào địa hình núi rừng hiểm trở, căn cứ Tân Tỉnh là nơi đứng chân, hoạt động, triển khai các chiến dịch quân sự của bộ đội và du kích địa phương.</p><p>Nơi đây gắn liền với nhiều sự kiện lịch sử quan trọng, nhiều trận đánh oanh liệt và những câu chuyện về tinh thần kiên cường bất khuất của quân và dân Nông Sơn trong những năm tháng chiến tranh gian khổ nhất.</p>`,
+    descEn:`<p>The Tan Tinh Revolutionary Base Relic Site was an important revolutionary base for resistance forces during the anti-American resistance war. Taking advantage of the rugged mountain terrain, Tan Tinh Base served as a foothold for local troops and guerrillas to operate and launch military campaigns.</p><p>This site is associated with many important historical events, heroic battles, and stories of the indomitable spirit of Nong Son's forces and people during the most difficult years of the war.</p>`,
+    videoId:'',
+    videoDescVi:'Video giới thiệu Khu căn cứ Tân Tỉnh',
+    videoDescEn:'Introduction to Tan Tinh Revolutionary Base',
+    infoVi:{period:'Kháng chiến chống Mỹ',type:'Căn cứ cách mạng',status:'Đang bảo tồn',recognized:'Cấp tỉnh'},
+    infoEn:{period:'Anti-American Resistance',type:'Revolutionary Base',status:'Being preserved',recognized:'Provincial level'},
+  },
+  {
+    id:8, cat:'can-cu', icon:'🪨', thumb:'g8',
+    nameVi:'Khu di tích Mộ cụ Nguyễn Đình Hiến',
+    nameEn:'Tomb of Elder Nguyen Dinh Hien',
+    addrVi:'Xã Nông Sơn, huyện Nông Sơn, tỉnh Quảng Nam',
+    addrEn:'Nong Son Commune, Nong Son District, Quang Nam',
+    catLabelVi:'Mộ phần – Di tích lịch sử', catLabelEn:'Tomb – Historical Relic',
+    descVi:`<p>Khu di tích Mộ cụ Nguyễn Đình Hiến là nơi an táng và tôn vinh một trong những bậc tiền nhân có công lớn đối với vùng đất Nông Sơn. Cụ Nguyễn Đình Hiến là người có đóng góp quan trọng trong việc xây dựng phong trào cách mạng tại địa phương từ những ngày đầu.</p><p>Di tích này không chỉ là nơi tưởng nhớ một cá nhân mà còn là biểu tượng của truyền thống yêu nước, tinh thần cách mạng đã được các bậc tiền nhân dày công vun đắp cho các thế hệ con cháu hôm nay.</p>`,
+    descEn:`<p>The Tomb of Elder Nguyen Dinh Hien commemorates one of the founding ancestors who made great contributions to the Nong Son region. Elder Nguyen Dinh Hien made important contributions to building the revolutionary movement locally from its earliest days.</p><p>This relic is not only a memorial to an individual but also a symbol of the patriotic tradition and revolutionary spirit that ancestors carefully cultivated for today's generations.</p>`,
+    videoId:'',
+    videoDescVi:'Video giới thiệu Khu di tích Mộ cụ Nguyễn Đình Hiến',
+    videoDescEn:'Introduction to the Tomb of Elder Nguyen Dinh Hien',
+    infoVi:{period:'Cuối thế kỷ 19 – đầu thế kỷ 20',type:'Mộ phần – Di tích lịch sử',status:'Đang bảo tồn',recognized:'Cấp xã'},
+    infoEn:{period:'Late 19th – early 20th century',type:'Tomb – Historical Relic',status:'Being preserved',recognized:'Commune level'},
+  },
+  {
+    id:9, cat:'can-cu', icon:'🔴', thumb:'g9',
+    nameVi:'Nơi thành lập Chi bộ Nguyễn Duy Hiệu',
+    nameEn:'Site of Nguyen Duy Hieu Party Cell Foundation',
+    addrVi:'Xã Quế Lộc (cũ) – nay thuộc xã Nông Sơn, Quảng Nam',
+    addrEn:'Former Que Loc – now Nong Son Commune, Quang Nam',
+    catLabelVi:'Chi bộ Đảng đầu tiên', catLabelEn:'First Party Cell',
+    descVi:`<p>Đây là nơi thành lập Chi bộ Nguyễn Duy Hiệu – chi bộ Đảng Cộng sản tiền thân của Đảng bộ xã Quế Lộc cũ. Sự kiện lịch sử này đánh dấu bước ngoặt quan trọng trong phong trào cách mạng của vùng đất Nông Sơn.</p><p>Chi bộ mang tên danh nhân Nguyễn Duy Hiệu – một sĩ phu yêu nước nổi tiếng của Quảng Nam trong phong trào Cần Vương – thể hiện sự kế thừa truyền thống yêu nước từ thế hệ này sang thế hệ khác.</p><p>Ngọn lửa cách mạng được thắp lên từ nơi đây đã lan rộng khắp vùng, tạo nền tảng vững chắc cho phong trào kháng chiến lâu dài và cuối cùng giành thắng lợi hoàn toàn.</p>`,
+    descEn:`<p>This is the site where the Nguyen Duy Hieu Party Cell was founded – the Communist Party cell that was the precursor of the Que Loc Commune Party Committee. This historic event marked an important turning point in the revolutionary movement of the Nong Son region.</p><p>The cell named after the patriotic scholar Nguyen Duy Hieu – a renowned patriot of Quang Nam during the Can Vuong movement – demonstrates the inheritance of patriotic tradition across generations.</p><p>The revolutionary flame ignited here spread throughout the region, creating a solid foundation for the long resistance movement that ultimately achieved complete victory.</p>`,
+    videoId:'',
+    videoDescVi:'Video giới thiệu Nơi thành lập Chi bộ Nguyễn Duy Hiệu',
+    videoDescEn:'Introduction to the Nguyen Duy Hieu Party Cell Foundation Site',
+    infoVi:{period:'Khoảng năm 1930',type:'Nơi thành lập tổ chức Đảng',status:'Đã gắn biển di tích',recognized:'Cấp tỉnh'},
+    infoEn:{period:'Around 1930',type:'Party Organization Founding Site',status:'Heritage plaque installed',recognized:'Provincial level'},
+  },
+  {
+    id:10, cat:'can-cu', icon:'🏞️', thumb:'g10',
+    nameVi:'Khu di tích Hố Lù',
+    nameEn:'Ho Lu Relic Site',
+    addrVi:'Vùng Hố Lù, xã Nông Sơn, huyện Nông Sơn, Quảng Nam',
+    addrEn:'Ho Lu area, Nong Son Commune, Nong Son District, Quang Nam',
+    catLabelVi:'Khu di tích lịch sử', catLabelEn:'Historical Relic Zone',
+    descVi:`<p>Khu di tích Hố Lù là địa điểm ghi dấu những sự kiện lịch sử đặc biệt gắn với cuộc đấu tranh cách mạng trên mảnh đất Nông Sơn. Tên gọi Hố Lù gắn liền với những câu chuyện hào hùng về sự hy sinh và chiến đấu của quân dân địa phương.</p><p>Nơi đây từng chứng kiến nhiều trận đánh, hoạt động cách mạng bí mật, là nơi ẩn náu và hoạt động của các chiến sĩ du kích địa phương trong những năm tháng chiến tranh ác liệt nhất.</p><p>Khu di tích Hố Lù hôm nay là địa điểm quan trọng trong hành trình "về nguồn", giáo dục truyền thống yêu nước cho thế hệ trẻ xã Nông Sơn.</p>`,
+    descEn:`<p>The Ho Lu Relic Site marks special historical events associated with the revolutionary struggle in the Nong Son region. The name Ho Lu is linked to heroic stories of sacrifice and fighting by local forces and people.</p><p>This place witnessed many battles, secret revolutionary activities, and served as a shelter and base of operations for local guerrillas during the most intense years of the war.</p><p>The Ho Lu Relic Site today is an important destination for "return to roots" journeys, educating the youth of Nong Son Commune about patriotic traditions.</p>`,
+    videoId:'',
+    videoDescVi:'Video giới thiệu Khu di tích Hố Lù',
+    videoDescEn:'Introduction to Ho Lu Relic Site',
+    infoVi:{period:'Kháng chiến chống Pháp & Mỹ',type:'Khu di tích lịch sử',status:'Đang nghiên cứu bảo tồn',recognized:'Cấp huyện'},
+    infoEn:{period:'Anti-French & Anti-American War',type:'Historical Relic Zone',status:'Under conservation study',recognized:'District level'},
+  },
+];
+
+/* ══ LANGUAGE ══ */
+let isEN = false;
+function toggleLang(){
+  isEN = !isEN;
+  document.body.classList.toggle('en', isEN);
+  document.getElementById('langBtn').textContent = isEN ? 'VI' : 'EN';
+}
+
+/* ══ MOBILE MENU ══ */
+function toggleMenu(){
+  document.getElementById('mobileNav').classList.toggle('open');
+}
+
+/* ══ RENDER CARDS ══ */
+function renderCards(list){
+  const grid = document.getElementById('cardsGrid');
+  grid.innerHTML = list.map((s,i) => `
+    <div class="card fi" data-cat="${s.cat}" onclick="openModal(${s.id-1})" style="transition-delay:${(i%3)*80}ms">
+      <div class="card-thumb ${s.thumb}">
+        <span class="t-icon">${s.icon}</span>
+        <div class="card-badge lang-vi">${s.catLabelVi}</div>
+        <div class="card-badge lang-en">${s.catLabelEn}</div>
+        <div class="card-number">${String(s.id).padStart(2,'0')}</div>
+      </div>
+      <div class="card-body">
+        <div class="card-addr">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span class="lang-vi">${s.addrVi}</span><span class="lang-en">${s.addrEn}</span>
+        </div>
+        <div class="card-name lang-vi">${s.nameVi}</div>
+        <div class="card-name lang-en">${s.nameEn}</div>
+        <div class="card-desc lang-vi">${s.descVi.replace(/<[^>]+>/g,' ').substring(0,160)}...</div>
+        <div class="card-desc lang-en">${s.descEn.replace(/<[^>]+>/g,' ').substring(0,160)}...</div>
+        <div class="card-foot">
+          <span class="card-cat lang-vi">${s.catLabelVi}</span>
+          <span class="card-cat lang-en">${s.catLabelEn}</span>
+          <a class="card-more lang-vi">Xem chi tiết →</a>
+          <a class="card-more lang-en">View details →</a>
+        </div>
+      </div>
+    </div>
+  `).join('');
+  observeCards();
+}
+
+/* ══ FILTER ══ */
+document.querySelectorAll('.ftab').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.ftab').forEach(b=>b.classList.remove('on'));
+    btn.classList.add('on');
+    const f = btn.dataset.f;
+    const filtered = f==='all' ? SITES : SITES.filter(s=>s.cat===f);
+    renderCards(filtered);
+  });
+});
+
+/* ══ SEARCH ══ */
+document.getElementById('searchInput').addEventListener('input', function(){
+  const q = this.value.toLowerCase();
+  document.querySelectorAll('.card').forEach(c=>{
+    c.style.display = c.textContent.toLowerCase().includes(q) ? '' : 'none';
+  });
+});
+
+/* ══ MAP LIST ══ */
+function buildMapList(){
+  const ml = document.getElementById('mapList');
+  ml.innerHTML = SITES.map((s,i)=>`
+    <div class="mli${i===0?' on':''}" onclick="selectMli(this)">
+      <div style="display:flex;align-items:flex-start;gap:7px">
+        <span class="mli-dot" style="margin-top:4px"></span>
+        <div>
+          <div class="mli-n lang-vi">${s.nameVi}</div>
+          <div class="mli-n lang-en">${s.nameEn}</div>
+          <div class="mli-a lang-vi">${s.addrVi}</div>
+          <div class="mli-a lang-en">${s.addrEn}</div>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+function selectMli(el){document.querySelectorAll('.mli').forEach(i=>i.classList.remove('on'));el.classList.add('on')}
+
+/* ══ FOOTER LINKS ══ */
+function buildFooter(){
+  document.getElementById('footerLinks').innerHTML = SITES.slice(0,6).map(s=>`
+    <li><a href="#di-tich" onclick="openModal(${s.id-1})"><span class="lang-vi">${s.nameVi}</span><span class="lang-en">${s.nameEn}</span></a></li>
+  `).join('');
+}
+
+/* ══ MODAL ══ */
+let curSite = null;
+function openModal(idx){
+  const s = SITES[idx]; curSite = s;
+  document.getElementById('mHero').style.background = `var(--${s.thumb.startsWith('g')?'':''})`;
+  // Set gradient
+  const gradMap={g1:'linear-gradient(135deg,#3a1010,#6b2020)',g2:'linear-gradient(135deg,#102030,#204060)',g3:'linear-gradient(135deg,#1a2a10,#304a20)',g4:'linear-gradient(135deg,#2a1a00,#503000)',g5:'linear-gradient(135deg,#200a30,#401060)',g6:'linear-gradient(135deg,#0a2a1a,#104030)',g7:'linear-gradient(135deg,#2a2010,#504030)',g8:'linear-gradient(135deg,#1a0a20,#301040)',g9:'linear-gradient(135deg,#0a1020,#102040)',g10:'linear-gradient(135deg,#201010,#401a1a)'};
+  document.getElementById('mHero').style.background = gradMap[s.thumb]||'linear-gradient(135deg,#1a1a1a,#333)';
+  document.getElementById('mIcon').textContent = s.icon;
+  document.getElementById('mBadge').innerHTML = `<span class="lang-vi">${s.catLabelVi}</span><span class="lang-en">${s.catLabelEn}</span>`;
+  document.getElementById('mTitle').innerHTML = `<span class="lang-vi">${s.nameVi}</span><span class="lang-en">${s.nameEn}</span>`;
+  document.getElementById('mAddr').innerHTML = `<span class="lang-vi">${s.addrVi}</span><span class="lang-en">${s.addrEn}</span>`;
+  document.getElementById('mDesc').innerHTML = `<div class="lang-vi">${s.descVi}</div><div class="lang-en">${s.descEn}</div>`;
+
+  // Video
+  const vw = document.getElementById('mVideoWrap');
+  if(s.videoId){
+    vw.innerHTML = `<iframe src="https://www.youtube.com/embed/${s.videoId}?rel=0" allowfullscreen></iframe>`;
+  } else {
+    vw.innerHTML = `<div class="video-placeholder"><div class="vp-icon">🎬</div><p class="lang-vi">Video giới thiệu sẽ được cập nhật<br><strong>${s.nameVi}</strong><br><br>Dán link YouTube vào đây để hiển thị</p><p class="lang-en">Introduction video coming soon<br><strong>${s.nameEn}</strong><br><br>Paste YouTube link here to display</p><a href="https://youtube.com" target="_blank" class="lang-vi">Mở YouTube ↗</a><a href="https://youtube.com" target="_blank" class="lang-en">Open YouTube ↗</a></div>`;
+  }
+  document.getElementById('mVideoCaption').innerHTML = `<span class="lang-vi">${s.videoDescVi}</span><span class="lang-en">${s.videoDescEn}</span>`;
+
+  // Gallery placeholder
+  const icons=['🏛️','📸','🌿','⚔️','📜','🪦'];
+  const grads=['#3a1010','#102030','#1a2a10','#2a1a00','#200a30','#0a2a1a'];
+  document.getElementById('mGallery').innerHTML = icons.map((ic,i)=>`
+    <div class="mgallery-item" style="background:${grads[i]}">${ic}</div>
+  `).join('');
+
+  // Info
+  const iv = s.infoVi, ie = s.infoEn;
+  const fields = [['period','Thời kỳ','Period'],['type','Loại di tích','Type'],['status','Tình trạng','Status'],['recognized','Công nhận','Recognition']];
+  document.getElementById('mInfo').innerHTML = fields.map(([k,lv,le])=>`
+    <div class="mig-item">
+      <div class="mig-label lang-vi">${lv}</div><div class="mig-label lang-en">${le}</div>
+      <div class="mig-val lang-vi">${iv[k]}</div><div class="mig-val lang-en">${ie[k]}</div>
+    </div>
+  `).join('');
+
+  // Reset to first tab
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('on'));
+  document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('on'));
+  document.querySelectorAll('.tab-btn')[0].classList.add('on');
+  document.getElementById('tab-thuyet-minh').classList.add('on');
+
+  document.getElementById('overlay').classList.add('open');
+  document.body.style.overflow='hidden';
+  // Apply lang state
+  if(isEN){document.getElementById('modal').querySelectorAll('.lang-vi').forEach(e=>e.style.display='none');document.getElementById('modal').querySelectorAll('.lang-en').forEach(e=>e.style.display='revert');}
+}
+
+function closeModal(){
+  document.getElementById('overlay').classList.remove('open');
+  document.body.style.overflow='';
+  // Stop video
+  const vw=document.getElementById('mVideoWrap');
+  const iframe=vw.querySelector('iframe');
+  if(iframe){const src=iframe.src;iframe.src='';iframe.src=src;}
+}
+function closeOutside(e){if(e.target===document.getElementById('overlay'))closeModal();}
+
+/* ══ TABS ══ */
+function switchTab(id, btn){
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('on'));
+  document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('on'));
+  btn.classList.add('on');
+  document.getElementById('tab-'+id).classList.add('on');
+}
+
+/* ══ SCROLL ANIMATE ══ */
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach((e,i)=>{
+    if(e.isIntersecting){
+      setTimeout(()=>e.target.classList.add('vis'),i*60);
+      obs.unobserve(e.target);
+    }
+  });
+},{threshold:0.08});
+function observeCards(){document.querySelectorAll('.fi:not(.vis)').forEach(el=>obs.observe(el))}
+
+/* ══ KEYBOARD ══ */
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+
+/* ══ INIT ══ */
+renderCards(SITES);
+buildMapList();
+buildFooter();
+document.querySelectorAll('.fi').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
